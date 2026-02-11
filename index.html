@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Profile Card</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: #e6ecff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            max-width: 350px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid #333;
+            border-radius: 10px;
+            text-align: center;
+
+            animation: appear 1s ease;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 2px solid #333;
+        }
+
+        h2 {
+            margin: 10px 0 5px;
+        }
+
+        p {
+            font-size: 14px;
+        }
+
+        ul {
+            text-align: left;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 12px;
+            background-color: #4a6cff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #2f4de0;
+        }
+
+        @keyframes appear {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+
+        @media (min-width: 600px) {
+            .card {
+                max-width: 500px;
+            }
+        }
+
+        @media (min-width: 900px) {
+            .card {
+                max-width: 700px;
+                display: flex;
+                gap: 20px;
+                text-align: left;
+            }
+
+            .left {
+                width: 40%;
+                text-align: center;
+            }
+
+            .right {
+                width: 60%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="left">
+        <img src="profile.JPG" alt="Profile">
+        <h2>Mohamed Matheen</h2>
+        <p>1st Year Engineering Student</p>
+    </div>
+
+    <div class="right">
+        <h3>About Me</h3>
+        <p>
+            I am learning basic web development. I know HTML and CSS
+            fundamentals and I am interested in building simple websites.
+        </p>
+
+        <h3>Skills</h3>
+        <ul>
+            <li>HTML Basics</li>
+            <li>CSS Basics</li>
+            <li>C Programming</li>
+        </ul>
+
+        <p><u>Email: student@mail.com</u></p>
+
+        <a href="#" class="btn">Contact Me</a>
+    </div>
+
+</div>
+
+</body>
+</html>
